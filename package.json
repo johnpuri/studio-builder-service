@@ -1,0 +1,16 @@
+{
+  "name": "studio-builder-service",
+  "version": "1.0.0",
+  "description": "Astro SSG Concept Builder powered by OpenCode Go DeepSeek V4.1",
+  "main": "builder-runner.js",
+  "type": "module",
+  "scripts": {
+    "start": "node builder-runner.js"
+  },
+  "dependencies": {
+    "pg-boss": "^10.1.2",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "fs-extra": "^11.3.0"
+  }
+}
